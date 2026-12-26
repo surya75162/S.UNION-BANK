@@ -1,0 +1,6 @@
+{
+  "name": "Union Bank of India – Kittane Branch Appointment Portal",
+  "description": "Book verified banking appointments at Union Bank of India, Kittane Branch, Hassan, Karnataka (IFSC: UBIN0916102). Real-time slot availability, service guidance, and branch directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,98 @@
+export const BRANCH_INFO = {
+  bankName: 'Union Bank of India',
+  branchName: 'Kittane Branch',
+  fullName: 'Union Bank of India – Kittane Branch',
+  category: 'Public Sector Bank (Scheduled Commercial Bank)',
+  addressLine1: 'Main Road, Kittane',
+  addressLine2: 'Hassan, Karnataka – 573212',
+  fullAddress: 'Main Road, Kittane, Hassan, Karnataka 573212, India',
+  district: 'Hassan',
+  state: 'Karnataka',
+  postalCode: '573212',
+  country: 'India',
+  ifsc: 'UBIN0916102',
+  micr: 'Not Listed (Confirm at Branch)',
+  phoneDisplay: '+91 8172 292061',
+  phoneHref: 'tel:+918172292061',
+  whatsappNumber: '919666606060',
+  whatsappDisplay: '+91 96666 06060',
+  whatsappLabel: 'UVConn Official WhatsApp Banking',
+  whatsappHref:
+    'https://wa.me/919666606060?text=Hi',
+  tollFreePrimary: '1800 2333',
+  tollFreeSecondary: '1800 8333',
+  fraudHelpline: '1800 8332',
+  cyberCrimeHelpline: '022-44546565',
+  nriHelpline: '022-44546567',
+  websiteUrl: 'https://www.unionbankofindia.bank.in',
+  mapsUrl: 'https://maps.app.goo.gl/2ExZapHHCjfZ7owF8',
+  directionsUrl:
+    'https://www.google.com/maps/dir/?api=1&destination=12.918158,76.120538',
+  coordinates: {
+    lat: 12.918158,
+    lng: 76.120538,
+  },
+  timezone: 'Asia/Kolkata',
+  timezoneLabel: 'IST (UTC+5:30)',
+  paymentRails: ['NEFT', 'RTGS', 'IMPS', 'UPI'] as const,
+  hoursSummary: [
+    { days: 'Monday – Friday', hours: '10:00 AM – 4:00 PM IST' },
+    { days: '1st, 3rd & 5th Saturday', hours: '10:00 AM – 4:00 PM IST' },
+    { days: '2nd & 4th Saturday', hours: 'Closed (RBI Mandate)' },
+    { days: 'Sunday & Public Holidays', hours: 'Closed' },
+  ],
+} as const;
+
+export const BRANCH_MEDIA = {
+  heroAtrium: '/src/assets/images/hero_bank_branch_1798299857760.jpg',
+  consultationLounge: '/src/assets/images/banking_lounge_interior_1798299857789.jpg',
+  loanAdvisoryDesk: '/src/assets/images/loan_advisory_desk_1798299857868.jpg',
+  digitalKiosk: '/src/assets/images/digital_banking_kiosk_1798299857711.jpg',
+  safeDepositVault: '/src/assets/images/safe_deposit_vault_1798299858542.jpg',
+  hassanHeritage: '/src/assets/images/hassan_agri_heritage_1798299858408.jpg',
+} as const;
+
+export const GALLERY_ITEMS = [
+  {
+    id: 'atrium',
+    title: 'Branch Reception & Waiting Lounge',
+    category: 'Interior',
+    caption: 'Illustrative branch environment — sunlit granite lobby with calm consultation seating.',
+    src: BRANCH_MEDIA.heroAtrium,
+  },
+  {
+    id: 'consultation',
+    title: 'Private Advisory Consultation Suite',
+    category: 'Advisory',
+    caption: 'Illustrative consultation desk for retail loan reviews, KYC updates, and deposit guidance.',
+    src: BRANCH_MEDIA.consultationLounge,
+  },
+  {
+    id: 'loans',
+    title: 'Housing & Retail Loan Desk',
+    category: 'Services',
+    caption: 'Illustrative advisory table supporting Union Home, Vehicle, and Education loan documentation.',
+    src: BRANCH_MEDIA.loanAdvisoryDesk,
+  },
+  {
+    id: 'digital',
+    title: 'Self-Service Digital Banking Corner',
+    category: 'Digital',
+    caption: 'Illustrative kiosk lobby supporting passbook, UPI, and Vyom digital banking onboarding.',
+    src: BRANCH_MEDIA.digitalKiosk,
+  },
+  {
+    id: 'vault',
+    title: 'Safe Deposit Locker Corridor',
+    category: 'Security',
+    caption: 'Illustrative vault environment for safe deposit locker inquiries and nomination services.',
+    src: BRANCH_MEDIA.safeDepositVault,
+  },
+  {
+    id: 'hassan',
+    title: 'Serving Hassan District Communities',
+    category: 'Region',
+    caption: 'Kittane sits along the rural-urban corridor of Hassan district, Karnataka (573212).',
+    src: BRANCH_MEDIA.hassanHeritage,
+  },
+] as const;
